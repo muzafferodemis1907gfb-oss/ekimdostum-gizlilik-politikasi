@@ -1,0 +1,86 @@
+EkimDostum Gizlilik Politikası
+Yürürlük tarihi: 28 Haziran 2026
+
+Bu Gizlilik Politikası, EkimDostum mobil uygulamasının kullanıcı verilerini nasıl topladığını, kullandığını, sakladığını ve koruduğunu açıklar. EkimDostum; tarla yönetimi, hava durumu, bitki hastalığı kontrolü, görev takibi, maliyet takibi, stok takibi ve piyasa verisi takibi amacıyla geliştirilmiş bir tarımsal karar destek uygulamasıdır.
+
+EkimDostum, kullanıcı verilerini satmaz. Veriler yalnızca uygulamanın temel işlevlerini sunmak, kullanıcı deneyimini iyileştirmek ve kullanıcının talep ettiği özellikleri çalıştırmak amacıyla kullanılır.
+
+1. Toplanan ve İşlenen Veriler
+
+Uygulama aşağıdaki veri türlerini işleyebilir:
+
+- Tarla ve üretim bilgileri: Tarla adı, şehir/bölge, ekili ürün, alan bilgisi, nem oranı, sezon ve görev kayıtları.
+- Fotoğraf verileri: Kullanıcının kamera veya galeri üzerinden seçtiği bitki/yaprak fotoğrafları.
+- Konum verileri: Kullanıcının izniyle alınan yaklaşık veya hassas konum; hava durumu ve bölgesel öneriler için kullanılır.
+- Görev ve bildirim verileri: Sulama, ilaçlama, gübreleme, hasat veya diğer tarla görevleri için oluşturulan hatırlatmalar.
+- Maliyet ve stok bilgileri: Kullanıcının uygulamaya girdiği gider, stok, ürün ve sezon kayıtları.
+- Piyasa takip bilgileri: Kullanıcının takip ettiği semboller, fiyat ekranları veya portföy kayıtları.
+- Teknik veriler: İnternet bağlantısı üzerinden servis çağrıları sırasında oluşan standart bağlantı bilgileri.
+
+2. Verilerin Kullanım Amaçları
+
+Veriler aşağıdaki amaçlarla kullanılır:
+
+- Tarla kayıtlarını ve aktif tarla bilgisini göstermek,
+- Bitki/yaprak fotoğrafı üzerinden hastalık kontrolü ve ön değerlendirme yapmak,
+- Konuma veya şehir bilgisine göre hava durumu tahmini göstermek,
+- Sulama, ilaçlama ve hastalık riski için karar destek önerileri sunmak,
+- Görev hatırlatmaları ve bildirimler oluşturmak,
+- Maliyet, stok, sezon ve tarla günlüğü kayıtlarını göstermek,
+- Piyasa veya borsa verilerini görüntülemek,
+- Uygulama güvenliğini, performansını ve işlevselliğini sağlamak.
+
+3. Kamera ve Fotoğraf Kullanımı
+
+Kamera ve galeri erişimi, yalnızca kullanıcının bitki veya yaprak fotoğrafı ile hastalık kontrolü yapabilmesi için kullanılır. Fotoğraflar, uygulamanın analiz özelliği kapsamında işlenir. Çevrimiçi yapay zekâ servisi etkinse, analiz amacıyla fotoğraf veya fotoğraftan türetilen veri ilgili servis sağlayıcıya gönderilebilir.
+
+4. Konum Kullanımı
+
+Konum izni, kullanıcının bulunduğu bölgeye uygun hava durumu ve tarımsal öneriler sunmak için kullanılır. Kullanıcı konum izni vermezse, uygulama şehir/tarla bilgisine göre tahmin üretmeye çalışabilir. Hava durumu servisi çağrılarında konuma bağlı koordinat bilgileri hava durumu sağlayıcısına iletilebilir.
+
+5. Bildirimler
+
+Bildirim izni, kullanıcının oluşturduğu tarla görevleri ve hatırlatmalar için kullanılır. Kullanıcı cihaz ayarlarından bildirim iznini kapatabilir.
+
+6. Üçüncü Taraf Servisler
+
+Uygulama bazı özellikler için üçüncü taraf servislerden yararlanabilir:
+
+- Open-Meteo: Hava durumu tahmini almak için kullanılır.
+- Twelve Data veya benzeri piyasa veri servisleri: Piyasa ve fiyat verilerini görüntülemek için kullanılabilir.
+- Hugging Face veya benzeri yapay zekâ servisleri: Etkinleştirildiğinde bitki hastalığı analizine destek verebilir.
+- Google arama/harici web servisleri: Kullanıcının hastalık araştırması yapmasına yardımcı olmak için kullanılabilir.
+
+Bu servislerin kendi gizlilik politikaları ve veri işleme koşulları olabilir. Kullanıcı, çevrimiçi özellikleri kullandığında ilgili servis sağlayıcıların kurallarına da tabi olabilir.
+
+7. Verilerin Saklanması
+
+Tarla, görev, maliyet, stok, günlük ve geçmiş kayıtları uygulama içinde veya cihazda yerel olarak saklanabilir. Kullanıcı uygulamayı silerse, cihazda saklanan yerel veriler de silinebilir. Çevrimiçi servisler tarafından işlenen veriler, ilgili servis sağlayıcının saklama politikalarına tabi olabilir.
+
+8. Verilerin Paylaşılması
+
+EkimDostum kullanıcı verilerini satmaz veya reklam amacıyla üçüncü taraflarla paylaşmaz. Veriler yalnızca kullanıcının talep ettiği uygulama özelliklerini çalıştırmak, yasal yükümlülükleri yerine getirmek veya servis sağlayıcılar aracılığıyla teknik hizmet sunmak amacıyla işlenebilir.
+
+9. Çocukların Gizliliği
+
+EkimDostum çocuklara yönelik özel olarak tasarlanmış bir uygulama değildir. Uygulama, tarımsal üretim yapan genel kullanıcılara yöneliktir. Çocuklardan bilerek kişisel veri toplanması amaçlanmaz.
+
+10. Güvenlik
+
+Kullanıcı verilerinin güvenliği için makul teknik ve idari önlemler alınır. Ancak internet üzerinden yapılan hiçbir veri iletiminin veya elektronik saklama yönteminin tamamen risksiz olduğu garanti edilemez.
+
+11. Kullanıcı Hakları
+
+Kullanıcılar uygulama içindeki kayıtlarını silebilir, uygulama izinlerini cihaz ayarlarından kapatabilir veya uygulamayı cihazdan kaldırarak yerel verilerin silinmesini sağlayabilir. Gizlilik talepleri için aşağıdaki iletişim adresinden geliştiriciyle iletişime geçilebilir.
+
+12. Politika Değişiklikleri
+
+Bu Gizlilik Politikası zaman zaman güncellenebilir. Güncellemeler bu sayfada yayımlandığı anda geçerli olur. Kullanıcıların politikayı belirli aralıklarla kontrol etmesi önerilir.
+
+13. İletişim
+
+Gizlilik politikası veya kişisel verilerle ilgili sorular için iletişim:
+
+Uygulama adı: EkimDostum
+Geliştirici: EkimDostum Geliştiricisi
+E-posta: DESTEK_EPOSTA_ADRESI@ornek.com
